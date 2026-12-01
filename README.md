@@ -25,7 +25,13 @@ Company("NVDA").income_statement(periods=5)
 
 ### edgar.tools
 
-An MCP server and API for SEC filings. Ask Claude, ChatGPT or Cursor about any company and get the answer from its latest filing, with the link. I'm a [Claude Certified Architect – Professional](https://www.credly.com/badges/6232a066-2bc9-49ba-9de8-bdd3a4c47707/public_url).
+Ask Claude, ChatGPT or Cursor about any company on EDGAR and get the answer from its latest filing, with the link to check it. It is an MCP server that reads the SEC record directly, [benchmarked 10–20× cheaper than web search](https://www.edgar.tools/mcp/benchmark?utm_source=github&utm_campaign=profile&utm_content=benchmark). There is a free tier.
+
+Connect your client to `https://app.edgar.tools/mcp` ([setup guide](https://app.edgar.tools/docs/mcp/setup?utm_source=github&utm_campaign=profile&utm_content=setup)).
+
+[MCP server](https://www.edgar.tools/mcp?utm_source=github&utm_campaign=profile&utm_content=mcp) · [Datasets in Parquet and DuckDB](https://www.edgar.tools/data?utm_source=github&utm_campaign=profile&utm_content=data) · [Pricing](https://app.edgar.tools/pricing?utm_source=github&utm_campaign=profile&utm_content=pricing)
+
+I'm a [Claude Certified Architect – Professional](https://www.credly.com/badges/6232a066-2bc9-49ba-9de8-bdd3a4c47707/public_url).
 
 ### Writing and talks
 
